@@ -1,0 +1,7 @@
+awk -f s3.awk cwnd1.tr>TCPVegas
+
+xgraph -x "Time(sec)" -y "CongestionwindowSize" -t "cwndforvegas" TCPVegas
+
+awk -f s3.awk cwnd2.tr>TCPReno
+
+xgraph -x "Time(sec)" -y "CongestionwindowSize" -t "cwndforreno" TCPReno
